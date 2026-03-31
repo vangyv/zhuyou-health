@@ -1,0 +1,24 @@
+{
+  "name": "zhuyou-health",
+  "version": "1.0.0",
+  "description": "中华传统中医祝由养生文化 Skill，包含二十四节气祝由养生法、中医名家知识库、经络养护方法",
+  "main": "scripts/daily-health.js",
+  "scripts": {
+    "daily": "node scripts/daily-health.js",
+    "doctor": "node scripts/find-doctor.js"
+  },
+  "keywords": [
+    "zhuyou",
+    "traditional-chinese-medicine",
+    "health",
+    "health-preservation",
+    "solar-terms",
+    "中医",
+    "祝由",
+    "养生",
+    "节气",
+    "传统文化"
+  ],
+  "author": "",
+  "license": "MIT"
+}
